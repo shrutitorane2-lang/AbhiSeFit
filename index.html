@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AbhiSeFit Fitness and Wellness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="#home" class="brand" aria-label="AbhiSeFit Home">
+        <img src="Picture2.png" alt="AbhiSeFit" class="brand-logo">
+        <span class="brand-tagline">Warm Up. Attack. Own It.</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Fitness and wellness hero slideshow">
+      <div class="slides" id="slides">
+        <article class="slide active">
+          <img src="C:\Users\shrut\Desktop\gym_management\pexels-sabinakallari-31000553.jpg" alt="Woman practicing yoga in a peaceful outdoor space">
+          <div class="slide-overlay">
+            <p class="slide-kicker">Mindful Fitness</p>
+            <h1>Peace. Strength. Balance.</h1>
+            <p>Build flexibility, confidence, and calm with guided yoga and wellness sessions.</p>
+            <div class="hero-actions">
+              <a href="#services" class="btn btn-primary">Explore Services</a>
+              <a href="#contact" class="btn btn-outline">Book a Session</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide">
+          <img src="C:\Users\shrut\Desktop\gym_management\pexels-scottwebb-28080.jpg" alt="Meditation class in a calm studio">
+          <div class="slide-overlay">
+            <p class="slide-kicker">Daily Motivation</p>
+            <h1>Start Your Fitness Journey Today</h1>
+            <p>Small consistent steps turn into powerful results. Begin where you are and keep moving.</p>
+            <div class="hero-actions">
+              <a href="#services" class="btn btn-primary">Explore Services</a>
+              <a href="#contact" class="btn btn-outline">Book a Session</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide">
+          <img src="C:\Users\shrut\Desktop\gym_management\pexels-ivan-s-4162487.jpg" alt="Peaceful nature trail with trees and morning light">
+          <div class="slide-overlay">
+            <p class="slide-kicker">Holistic Wellness</p>
+            <h1>Transform Your Body &amp; Mind</h1>
+            <p>Train your body, nourish your habits, and reset your focus with balanced routines.</p>
+            <div class="hero-actions">
+              <a href="#services" class="btn btn-primary">Explore Services</a>
+              <a href="#contact" class="btn btn-outline">Book a Session</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80" alt="People working out in a modern gym">
+          <div class="slide-overlay">
+            <p class="slide-kicker">Strength Training</p>
+            <h1>Train Strong, Feel Energized</h1>
+            <p>From beginner plans to advanced workouts, our trainers help you move with purpose.</p>
+            <div class="hero-actions">
+              <a href="#services" class="btn btn-primary">Explore Services</a>
+              <a href="#contact" class="btn btn-outline">Book a Session</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="slide-dots" id="slideDots" aria-label="Slideshow navigation">
+        <button class="dot active" data-slide="0" aria-label="Go to slide 1"></button>
+        <button class="dot" data-slide="1" aria-label="Go to slide 2"></button>
+        <button class="dot" data-slide="2" aria-label="Go to slide 3"></button>
+        <button class="dot" data-slide="3" aria-label="Go to slide 4"></button>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="gallery-header">
+          <div>
+            <p class="section-kicker">Gallery</p>
+            <h2>Moments from our fitness and wellness space.</h2>
+          </div>
+          <p class="gallery-copy">Explore a calm blend of yoga, strength, movement, nutrition, and mindful recovery captured through our daily wellness moments.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card-large">
+            <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=900&q=80" alt="Yoga group session in studio">
+            <figcaption>
+              <span class="gallery-tag">Yoga Flow</span>
+              <h3>Peaceful studio sessions</h3>
+              <p>Gentle movement and focus-driven practice in a calming environment.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="Fitness training with dumbbells">
+            <figcaption>
+              <span class="gallery-tag">Strength</span>
+              <h3>Focused workout energy</h3>
+              <p>Motivating sessions built for endurance, strength, and confidence.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80" alt="Meditation pose near window">
+            <figcaption>
+              <span class="gallery-tag">Meditation</span>
+              <h3>Quiet moments of calm</h3>
+              <p>Mindful breathing and stillness to reset body and mind.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-card-large">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80" alt="Athlete in gym workout">
+            <figcaption>
+              <span class="gallery-tag">Performance</span>
+              <h3>Train with purpose</h3>
+              <p>Dynamic coaching and modern fitness routines for every level.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=900&q=80" alt="Healthy meal with vegetables and grains">
+            <figcaption>
+              <span class="gallery-tag">Nutrition</span>
+              <h3>Healthy food inspiration</h3>
+              <p>Balanced meals that support recovery, energy, and wellness goals.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1507398941214-572c25f4b1dc?auto=format&fit=crop&w=900&q=80" alt="Woman stretching in peaceful nature">
+            <figcaption>
+              <span class="gallery-tag">Recovery</span>
+              <h3>Stretch, breathe, renew</h3>
+              <p>Outdoor movement and recovery practices for a balanced lifestyle.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <p class="section-kicker">Services</p>
+        <h2>Programs designed for every fitness journey.</h2>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Yoga Training</h3>
+            <p>Improve flexibility, posture, and inner calm through guided yoga flows.</p>
+          </article>
+          <article class="service-card">
+            <h3>Gym Training</h3>
+            <p>Build strength and endurance with personalized workouts and expert coaching.</p>
+          </article>
+          <article class="service-card">
+            <h3>Meditation</h3>
+            <p>Breathwork and mindfulness sessions for stress relief and mental clarity.</p>
+          </article>
+          <article class="service-card">
+            <h3>Diet Planning</h3>
+            <p>Simple nutrition guidance and meal strategies tailored to your lifestyle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="section-kicker">About Us</p>
+          <h2>Fitness and wellness made simple, supportive, and sustainable.</h2>
+          <p>
+            AbhiSeFit is a wellness-focused fitness studio that combines movement, recovery, and mindful living.
+            We believe true health is built through consistency, good coaching, and habits that fit real life.
+          </p>
+        </div>
+
+        <div class="about-cards">
+          <article class="about-card">
+            <h3>Personal Guidance</h3>
+            <p>Friendly trainers who design workouts around your goals and comfort level.</p>
+          </article>
+          <article class="about-card">
+            <h3>Balanced Routine</h3>
+            <p>Strength, flexibility, recovery, and nutrition support in one complete plan.</p>
+          </article>
+          <article class="about-card">
+            <h3>Mind and Body</h3>
+            <p>Wellness practices that improve focus, sleep, stress management, and confidence.</p>
+          </article>
+          <article class="about-card">
+            <h3>Community Energy</h3>
+            <p>Positive classes and group sessions that keep you inspired week after week.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2>Ready to begin your wellness journey?</h2>
+          <p>Send us a message and we will help you choose the right plan for your goals.</p>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your fitness goals" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 AbhiSeFit Fitness and Wellness. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
